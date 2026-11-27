@@ -1,0 +1,46 @@
+.ra-page{min-height:calc(100dvh - 50px);background:#f7f7f7;color:#252525;font-size:14px;padding-bottom:24px}
+.ra-page button,.ra-page a{font:inherit;-webkit-tap-highlight-color:transparent}
+.ra-page button{appearance:none;border:0;background:none;color:inherit;padding:0;cursor:pointer}
+.ra-page a{color:inherit;text-decoration:none}
+.ra-page button:focus-visible,.ra-page a:focus-visible{outline:2px solid #ef4a38;outline-offset:3px}
+.ra-header{position:relative;height:157px;background-color:#ff4a35;background-repeat:no-repeat;background-size:cover;background-position:center top;color:#fff}
+.ra-top-actions{height:36px;display:flex;justify-content:flex-end;align-items:center;padding-right:10px;gap:4px}
+.ra-top-actions button{width:30px;height:30px;display:grid;place-items:center}
+.ra-top-actions img{width:16px;height:16px;object-fit:contain}
+.ra-identity{display:flex;align-items:center;gap:12px;margin:13px 17px 0 25px;min-width:0}
+.ra-avatar{width:48px;height:48px;flex:none}
+.ra-avatar img{display:block;width:48px;height:48px;border-radius:50%;object-fit:contain}
+.ra-page .ra-name{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:2px;min-width:0;max-width:230px;text-align:left;color:#fff;line-height:1.6}
+.ra-name strong{font-size:15px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:210px}
+.ra-name small{flex-basis:100%;font-size:11px;opacity:.85;line-height:1.5}
+.ra-page .ra-login{margin-left:auto;flex:none;font-size:12px;color:#fff}
+.ra-saved-panel{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));height:74px;margin:-20px 10px 0;background:#fff;border-radius:2px 2px 0 0}
+.ra-saved-panel button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;position:relative}
+.ra-saved-panel button:first-child:after{content:"";position:absolute;right:0;top:15px;height:16px;width:1px;background:#6f6f6f}
+.ra-saved-panel span{display:flex;align-items:center;gap:4px;line-height:1.4;font-size:12px}
+.ra-saved-panel img{width:12px;height:12px;object-fit:contain}
+.ra-saved-panel b{font-size:14px;font-weight:600;line-height:1.2}
+.ra-orders{background:#fff;min-height:124px;padding-bottom:8px}
+.ra-panel-heading{height:40px;display:flex;align-items:center;justify-content:space-between;padding:0 10px;gap:6px}
+.ra-panel-heading h2,.ra-services h2{font-size:14px;line-height:1.6;margin:0;font-weight:700}
+.ra-panel-heading button{display:flex;align-items:center;gap:3px;color:#777;font-size:11px;white-space:nowrap}
+.ra-order-links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:4px 7px 0;gap:2px}
+.ra-order-links>button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:0 2px;text-align:center;font-size:10.5px;line-height:1.55;min-height:70px;color:#555}
+.ra-order-icon{position:relative;display:grid;place-items:center;height:29px;width:32px}
+.ra-order-icon>b{position:absolute;top:-5px;right:-5px;min-width:15px;height:15px;display:flex;align-items:center;justify-content:center;border:1px solid #f44837;background:#fff;color:#ef4636;border-radius:10px;font:10px Arial,sans-serif;padding:0 3px}
+.ra-order-links>button>span:last-child{max-width:65px}
+.ra-services{padding:0 10px;margin-top:0}
+.ra-services h2{height:31px;display:flex;align-items:center}
+.ra-service-grid{background:#fff;border:1px solid #f0f0f0;box-shadow:0 0 4px #00000007;border-radius:2px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:3px 0}
+.ra-service-grid>button,.ra-service-grid>a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:69px;padding:5px 2px;text-align:center;color:#333;font-size:10.5px;line-height:1.5}
+.ra-service-grid svg{color:#686868}
+.ra-service-grid span{width:100%;white-space:normal}
+.ra-service-grid .ra-admin-link svg{color:#f14e35}
+.ra-prototype{font-size:10px;text-align:center;color:#aaa;margin:20px 0 0;line-height:1.5}
+
+/* Custom menu labels may wrap while default labels keep their current layout. */
+.ra-page .ra-login{max-width:25%;overflow-wrap:anywhere}
+.ra-panel-heading{height:auto;min-height:40px}
+.ra-panel-heading h2,.ra-order-links>button>span:last-child,.ra-service-grid span,.ra-prototype{overflow-wrap:anywhere}
+.ra-panel-heading button{max-width:40%;white-space:normal;overflow-wrap:anywhere}
+.ra-services h2{height:auto;min-height:31px;overflow-wrap:anywhere}

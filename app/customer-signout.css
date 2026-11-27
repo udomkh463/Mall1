@@ -1,0 +1,5 @@
+.customer-signout{margin:18px 0;text-align:center}
+.customer-signout button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;max-width:100%;padding:8px 14px;border:0;background:transparent;color:#6d7585;font:inherit;font-size:14px;line-height:1.8;cursor:pointer;overflow-wrap:anywhere}
+.customer-signout button:disabled{cursor:wait;opacity:.6}.customer-signout button:focus-visible{outline:3px solid #44a9d4;outline-offset:3px;border-radius:6px}
+.customer-signout p{color:#a53c2b;font-size:14px;line-height:1.8;margin:6px 12px}.customer-signout svg{flex-shrink:0}.customer-signout-spin{animation:customer-signout-spin 1s linear infinite}@keyframes customer-signout-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.customer-signout-spin{animation:none}}

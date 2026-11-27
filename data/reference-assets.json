@@ -1,0 +1,366 @@
+{
+  "navHome": {
+    "path": "/reference/navHome.png",
+    "sourceUrl": "https://www.mall169.com/cwap/static/images/11.png",
+    "width": 72,
+    "height": 72,
+    "bytes": 772
+  },
+  "navCategories": {
+    "path": "/reference/navCategories.png",
+    "sourceUrl": "https://www.mall169.com/cwap/static/images/2.png",
+    "width": 72,
+    "height": 72,
+    "bytes": 599
+  },
+  "navHistory": {
+    "path": "/reference/navHistory.png",
+    "sourceUrl": "https://www.mall169.com/cwap/static/images/3.png",
+    "width": 72,
+    "height": 72,
+    "bytes": 811
+  },
+  "navCart": {
+    "path": "/reference/navCart.png",
+    "sourceUrl": "https://www.mall169.com/cwap/static/images/4.png",
+    "width": 72,
+    "height": 72,
+    "bytes": 611
+  },
+  "navAccount": {
+    "path": "/reference/navAccount.png",
+    "sourceUrl": "https://www.mall169.com/cwap/static/images/5.png",
+    "width": 72,
+    "height": 72,
+    "bytes": 602
+  },
+  "search": {
+    "path": "/reference/search.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/search.png",
+    "width": 60,
+    "height": 60,
+    "bytes": 653
+  },
+  "message": {
+    "path": "/reference/message.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/message.png",
+    "width": 38,
+    "height": 37,
+    "bytes": 908
+  },
+  "homeIndicator": {
+    "path": "/reference/homeIndicator.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/index/icon.png",
+    "width": 27,
+    "height": 9,
+    "bytes": 297
+  },
+  "categoryMenu": {
+    "path": "/reference/categoryMenu.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/index/sort.png",
+    "width": 32,
+    "height": 26,
+    "bytes": 358
+  },
+  "phone": {
+    "path": "/reference/phone.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/index/mobile.png",
+    "width": 200,
+    "height": 200,
+    "bytes": 5091
+  },
+  "notice": {
+    "path": "/reference/notice.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/index/notice1.png",
+    "width": 127,
+    "height": 80,
+    "bytes": 4295
+  },
+  "add": {
+    "path": "/reference/add.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/index/add3.png",
+    "width": 48,
+    "height": 48,
+    "bytes": 759
+  },
+  "store": {
+    "path": "/reference/store.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/dianpu.png",
+    "width": 50,
+    "height": 50,
+    "bytes": 1335
+  },
+  "service": {
+    "path": "/reference/service.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/kefu.png",
+    "width": 50,
+    "height": 50,
+    "bytes": 1942
+  },
+  "cart": {
+    "path": "/reference/cart.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/gouwuche.png",
+    "width": 50,
+    "height": 50,
+    "bytes": 1412
+  },
+  "back": {
+    "path": "/reference/back.jpg",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/back.jpg",
+    "width": 43,
+    "height": 43,
+    "bytes": 674
+  },
+  "favorite": {
+    "path": "/reference/favorite.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/shoucang2.png",
+    "width": 44,
+    "height": 40,
+    "bytes": 1738
+  },
+  "share": {
+    "path": "/reference/share.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/fenxiang.png",
+    "width": 38,
+    "height": 40,
+    "bytes": 1170
+  },
+  "right1": {
+    "path": "/reference/right1.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/right1.png",
+    "width": 14,
+    "height": 24,
+    "bytes": 564
+  },
+  "location": {
+    "path": "/reference/location.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/dizhi.png",
+    "width": 38,
+    "height": 47,
+    "bytes": 1232
+  },
+  "right": {
+    "path": "/reference/right.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/right.png",
+    "width": 12,
+    "height": 20,
+    "bytes": 347
+  },
+  "detailLeft": {
+    "path": "/reference/detailLeft.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/detail_left.png",
+    "width": 171,
+    "height": 18,
+    "bytes": 665
+  },
+  "detailRight": {
+    "path": "/reference/detailRight.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/detail_right.png",
+    "width": 171,
+    "height": 18,
+    "bytes": 662
+  },
+  "close": {
+    "path": "/reference/close.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/close.png",
+    "width": 28,
+    "height": 28,
+    "bytes": 619
+  },
+  "emptyOrders": {
+    "path": "/reference/emptyOrders.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/no_order_list.png",
+    "width": 150,
+    "height": 150,
+    "bytes": 1246
+  },
+  "star": {
+    "path": "/reference/star.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/star_r.png",
+    "width": 60,
+    "height": 60,
+    "bytes": 510
+  },
+  "high": {
+    "path": "/reference/high.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/hight.png",
+    "width": 30,
+    "height": 30,
+    "bytes": 763
+  },
+  "storeLogo": {
+    "path": "/reference/storeLogo.jpg",
+    "sourceUrl": "https://www.mall169.com/data/upload/mall/store/07890641742894558.jpg",
+    "width": 512,
+    "height": 512,
+    "bytes": 40921
+  },
+  "socialTelegram": {
+    "path": "/reference/socialTelegram.png",
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/06/11/3VXioqFJYUZhT71IIdyEkMSGkh7x7bQH.png",
+    "width": 256,
+    "height": 256,
+    "bytes": 4191
+  },
+  "socialMessenger": {
+    "path": "/reference/socialMessenger.png",
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/06/11/4fXCoilriw5aZ9JGjPPvROMHHkFjVjGJ.png",
+    "width": 256,
+    "height": 256,
+    "bytes": 36250
+  },
+  "socialTelegramGroup": {
+    "path": "/reference/socialTelegramGroup.jpg",
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/06/11/s2nZfSZyCh6ltJOCC8rbDz1wwopqpXEr.jpg",
+    "width": 500,
+    "height": 500,
+    "bytes": 12583
+  },
+  "socialFacebookGroup": {
+    "path": "/reference/socialFacebookGroup.png",
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/06/11/LCJpH1o1iF4nT6uluxXd2KLJuhPqD7r1.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 57960
+  },
+  "socialFacebookPage": {
+    "path": "/reference/socialFacebookPage.png",
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/06/11/npvJHS7mEWzc6pptzKsbEKbdsDHrsOXQ.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 57960
+  },
+  "orderTutorial": {
+    "path": "/reference/orderTutorial.webp",
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/01/08/99008355df56853166dba284f1ed0da3.jpg",
+    "width": 900,
+    "height": 900,
+    "bytes": 68516
+  },
+  "whiteSearch": {
+    "path": "/reference/locale.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/3s.png",
+    "width": 88,
+    "height": 88,
+    "bytes": 2783
+  },
+  "promoGift": {
+    "path": "/images/banner-gift.webp",
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/08/27/GeTL64vgYM6oXdJRRMJJpa3b55PQICxR.jpg",
+    "width": 900,
+    "height": 900,
+    "bytes": 104412
+  },
+  "promoRewards": {
+    "path": "/images/banner-rewards.webp",
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/08/27/Hvev1w1n5z3Znh7IkxtMZfgAJW3w3mZO.png",
+    "width": 900,
+    "height": 900,
+    "bytes": 67602
+  },
+  "emptyCart": {
+    "path": "/reference/emptyCart.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/active4_m.png",
+    "width": 105,
+    "height": 105,
+    "bytes": 8169
+  },
+  "navAccountActive": {
+    "path": "/reference/navAccountActive.png",
+    "sourceUrl": "https://www.mall169.com/cwap/static/images/55.png",
+    "width": 72,
+    "height": 72,
+    "bytes": 835
+  },
+  "accountSettings": {
+    "path": "/reference/accountSettings.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx//site/mine_set.png",
+    "width": 20,
+    "height": 20,
+    "bytes": 487
+  },
+  "accountAvatar": {
+    "path": "/reference/accountAvatar.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx//site/mine_default_avator.png",
+    "width": 95,
+    "height": 95,
+    "bytes": 2160
+  },
+  "accountFavorite": {
+    "path": "/reference/accountFavorite.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx//site/mine_like.png",
+    "width": 29,
+    "height": 27,
+    "bytes": 771
+  },
+  "navCartActive": {
+    "path": "/reference/navCartActive.png",
+    "sourceUrl": "https://www.mall169.com/cwap/static/images/44.png",
+    "width": 72,
+    "height": 72,
+    "bytes": 761
+  },
+  "accountMessage": {
+    "path": "/reference/accountMessage.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx//site/mine_msg.png",
+    "width": 19,
+    "height": 20,
+    "bytes": 404
+  },
+  "navHomeInactive": {
+    "path": "/reference/navHomeInactive.png",
+    "sourceUrl": "https://www.mall169.com/cwap/static/images/1.png",
+    "width": 72,
+    "height": 72,
+    "bytes": 512
+  },
+  "accountHistory": {
+    "path": "/reference/accountHistory.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx//site/mine_footprint.png",
+    "width": 14,
+    "height": 14,
+    "bytes": 308
+  },
+  "accountTime": {
+    "path": "/reference/accountTime.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/site/mine_time.png",
+    "width": 11,
+    "height": 12,
+    "bytes": 237
+  },
+  "accountEntry": {
+    "path": "/reference/accountEntry.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/user_ltr.png",
+    "width": 30,
+    "height": 52,
+    "bytes": 261
+  },
+  "accountBackground": {
+    "path": "/reference/accountBackground.png",
+    "sourceUrl": "https://www.mall169.com/static/wx_xcx/member_top_bg2.png",
+    "width": 1500,
+    "height": 262,
+    "bytes": 34314
+  },
+  "speakerDetail3": {
+    "path": "/reference/speakerDetail3.webp",
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/07/17/4da5b2b4ed217cc6a04d89c31a3dd821.jpg",
+    "width": 550,
+    "height": 550,
+    "bytes": 7314
+  },
+  "speakerDetail1": {
+    "path": "/reference/speakerDetail1.webp",
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/07/17/f4402ec61e79ff154ec48bb3e7573c37.jpg",
+    "width": 790,
+    "height": 790,
+    "bytes": 62594
+  },
+  "speakerDetail2": {
+    "path": "/reference/speakerDetail2.webp",
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/07/17/68345c896f837780a96ba7758bf00468.png",
+    "width": 1000,
+    "height": 1000,
+    "bytes": 82468
+  }
+}

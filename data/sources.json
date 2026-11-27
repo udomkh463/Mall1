@@ -1,0 +1,99 @@
+{
+  "reference": "https://www.mall169.com/cwap/#/",
+  "observed": "2026-11-27",
+  "note": "Private reference/sample catalog; prices were observed in public reference UI. Stock is sample inventory. Only PULSE4 original price was observed; other originalPrice values are null.",
+  "products": [
+    {
+      "id": 1,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/31/7d333bb9ceff649c73a0aec5e703af57.png"
+    },
+    {
+      "id": 2,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/07/17/459e69c74720a2b3a37602c92ad02989.png"
+    },
+    {
+      "id": 3,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/14/8e9915362fd66be9ddfee0ebf06ec697.jpg"
+    },
+    {
+      "id": 4,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/02/6c4035b071673496365fcb548b98cdaa.jpg"
+    },
+    {
+      "id": 5,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/07/20/e68f92f863c0a351331cd61e36c402d2.png"
+    },
+    {
+      "id": 6,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/08/e908585bcad5f5ea984c760f3d5fbe88.jpg"
+    },
+    {
+      "id": 7,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/06/9ff6c99d97f5d358a3d904022491ab52.jpg"
+    },
+    {
+      "id": 8,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/01/07/8361e1d9389bb299fbbaf1ca4aea143e.jpg"
+    },
+    {
+      "id": 9,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/14/de0d7fa4acfc2732aa12f6f3e33d9f2d.jpg"
+    },
+    {
+      "id": 10,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/20/a112bb5f970462add1dc3c9444cc6603.png"
+    },
+    {
+      "id": 11,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/02/572c6f0bdf7ef77e2f1b8dcb83126a80.jpg"
+    },
+    {
+      "id": 12,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/09/04/c6b8fa1544918b38eb2ae93f3f5e37dd.png"
+    },
+    {
+      "id": 13,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/27/b01b9b674b03a49143aa449bc68f1a6c.jpg"
+    },
+    {
+      "id": 14,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/04/03/f96d006fa792ef2e94ef6ea122d1df2d.jpg"
+    },
+    {
+      "id": 15,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/17/6164f94b7ef3f0766db62e84fa2f5009.png"
+    },
+    {
+      "id": 16,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/20/3ca62e23105d9d505ddb7fb5195543b7.jpg"
+    },
+    {
+      "id": 17,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2025/11/07/365caeb5d7deb168ce5dbd5baa5a837c.jfif"
+    },
+    {
+      "id": 18,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/20/7fb8edc37f63ad604ea533c3fdcaa856.jpg"
+    },
+    {
+      "id": 19,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/08/28/31e373a80cfa10eaae6f322e16da5524.png"
+    },
+    {
+      "id": 20,
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/15/249825ab1205d62ac975366a92bb9b63.jpg"
+    }
+  ],
+  "banners": [
+    {
+      "id": "banner-gift",
+      "image": "/images/banner-gift.webp",
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/08/27/GeTL64vgYM6oXdJRRMJJpa3b55PQICxR.jpg"
+    },
+    {
+      "id": "banner-rewards",
+      "image": "/images/banner-rewards.webp",
+      "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/08/27/Hvev1w1n5z3Znh7IkxtMZfgAJW3w3mZO.png"
+    }
+  ]
+}

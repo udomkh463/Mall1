@@ -1,0 +1,68 @@
+[
+  {
+    "id": "electronics",
+    "name": "គ្រឿងអគ្គិសនី",
+    "enName": "Electronics",
+    "image": "/images/pulse4-speaker.webp"
+  },
+  {
+    "id": "home",
+    "name": "ទំនិញទូទៅ",
+    "enName": "Home & living",
+    "image": "/images/kitchen-knife-set.webp"
+  },
+  {
+    "id": "shoes",
+    "name": "ស្បែកជើង",
+    "enName": "Shoes",
+    "image": null
+  },
+  {
+    "id": "bags",
+    "name": "កាបូប",
+    "enName": "Bags",
+    "image": "/images/women-bag.webp"
+  },
+  {
+    "id": "toys",
+    "name": "សម្ភារៈលេងកុមារ",
+    "enName": "Toys",
+    "image": "/images/bubble-plane.webp"
+  },
+  {
+    "id": "tools",
+    "name": "ឧបករណ៍ជួសជុល",
+    "enName": "Tools",
+    "image": "/images/fishing-kit.webp"
+  },
+  {
+    "id": "jewelry",
+    "name": "គ្រឿងបំពាក់",
+    "enName": "Accessories",
+    "image": "/images/pearl-necklace.webp"
+  },
+  {
+    "id": "fashion",
+    "name": "សម្លៀកបំពាក់",
+    "enName": "Fashion",
+    "image": null
+  },
+  {
+    "id": "auto",
+    "name": "សម្ភារៈឡាន និងម៉ូតូ",
+    "enName": "Auto & bikes",
+    "image": "/images/bicycle-lamp.webp"
+  },
+  {
+    "id": "beauty",
+    "name": "គ្រឿងសម្អាង",
+    "enName": "Beauty",
+    "image": "/images/body-wash.webp"
+  },
+  {
+    "id": "food",
+    "name": "អាហារ",
+    "enName": "Food & drinks",
+    "image": "/images/tamarind-drink.webp"
+  }
+]

@@ -1,0 +1,363 @@
+[
+  {
+    "id": 1,
+    "slug": "pearl-necklace",
+    "name": "ខ្សែកម៉ូតម៉ូដទាន់សម័យ",
+    "enName": "Pearl necklace",
+    "category": "jewelry",
+    "price": 0.5,
+    "originalPrice": null,
+    "image": "/images/pearl-necklace.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/31/7d333bb9ceff649c73a0aec5e703af57.png",
+    "isSample": true
+  },
+  {
+    "id": 2,
+    "slug": "pulse4-speaker",
+    "name": "ឧបករណ៍ចាក់ចម្រៀងប៊្លូធូសខាងក្រៅ PULSE4",
+    "enName": "PULSE4 Bluetooth speaker",
+    "category": "electronics",
+    "price": 8.9,
+    "originalPrice": 25.0,
+    "image": "/images/pulse4-speaker.webp",
+    "stock": 30,
+    "description": "ឧបករណ៍ចាក់ចម្រៀងប៊្លូធូសខាងក្រៅ PULSE456 · PULSE456户外蓝牙音响RGB · speaker",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ខ្មៅ · Type-C",
+      "ស · Type-C"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/07/17/459e69c74720a2b3a37602c92ad02989.png",
+    "isSample": true
+  },
+  {
+    "id": 3,
+    "slug": "kitchen-knife-set",
+    "name": "ឈុតកាំបិតផ្ទះបាយ",
+    "enName": "Kitchen knife set",
+    "category": "home",
+    "price": 1.99,
+    "originalPrice": null,
+    "image": "/images/kitchen-knife-set.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/14/8e9915362fd66be9ddfee0ebf06ec697.jpg",
+    "isSample": true
+  },
+  {
+    "id": 4,
+    "slug": "leaf-necklace",
+    "name": "ខ្សែកស្លឹកឈើដាំគ្រាប់គុជ",
+    "enName": "Leaf pearl necklace",
+    "category": "jewelry",
+    "price": 0.5,
+    "originalPrice": null,
+    "image": "/images/leaf-necklace.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/02/6c4035b071673496365fcb548b98cdaa.jpg",
+    "isSample": true
+  },
+  {
+    "id": 5,
+    "slug": "tamarind-drink",
+    "name": "ទឹកផ្លែអំពិល ១កេះ (៣១០មល × ២៤កំប៉ុង)",
+    "enName": "Tamarind drink · 24 cans × 310 ml",
+    "category": "food",
+    "price": 4.99,
+    "originalPrice": null,
+    "image": "/images/tamarind-drink.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/07/20/e68f92f863c0a351331cd61e36c402d2.png",
+    "isSample": true
+  },
+  {
+    "id": 6,
+    "slug": "fishing-kit",
+    "name": "ឈុតដងសន្ទូច",
+    "enName": "Fishing kit",
+    "category": "tools",
+    "price": 7.99,
+    "originalPrice": null,
+    "image": "/images/fishing-kit.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/08/e908585bcad5f5ea984c760f3d5fbe88.jpg",
+    "isSample": true
+  },
+  {
+    "id": 7,
+    "slug": "fashion-necklace",
+    "name": "នាឡិកាខ្សែគុជ",
+    "enName": "Pearl watch",
+    "category": "jewelry",
+    "price": 0.5,
+    "originalPrice": null,
+    "image": "/images/fashion-necklace.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/06/9ff6c99d97f5d358a3d904022491ab52.jpg",
+    "isSample": true
+  },
+  {
+    "id": 8,
+    "slug": "bicycle-lamp",
+    "name": "អំពូលសម្រាប់ដាក់លើកង់ ALD-BK02",
+    "enName": "ALD-BK02 bicycle light",
+    "category": "auto",
+    "price": 1.72,
+    "originalPrice": null,
+    "image": "/images/bicycle-lamp.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/01/07/8361e1d9389bb299fbbaf1ca4aea143e.jpg",
+    "isSample": true
+  },
+  {
+    "id": 9,
+    "slug": "laptop-stand",
+    "name": "ជើងទម្រកុំព្យូទ័រយួរដៃ",
+    "enName": "Laptop stand",
+    "category": "electronics",
+    "price": 0.99,
+    "originalPrice": null,
+    "image": "/images/laptop-stand.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/14/de0d7fa4acfc2732aa12f6f3e33d9f2d.jpg",
+    "isSample": true
+  },
+  {
+    "id": 10,
+    "slug": "spicy-sausage",
+    "name": "សាច់ក្រករសជាតិហឹរ ៣៣ក្រាម · ៣០កញ្ចប់",
+    "enName": "Spicy sausage · 30 packs",
+    "category": "food",
+    "price": 3.25,
+    "originalPrice": null,
+    "image": "/images/spicy-sausage.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/20/a112bb5f970462add1dc3c9444cc6603.png",
+    "isSample": true
+  },
+  {
+    "id": 11,
+    "slug": "bow-necklace",
+    "name": "ខ្សែកបូរម៉ូតទាន់សម័យ",
+    "enName": "Bow necklace",
+    "category": "jewelry",
+    "price": 0.5,
+    "originalPrice": null,
+    "image": "/images/bow-necklace.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/02/572c6f0bdf7ef77e2f1b8dcb83126a80.jpg",
+    "isSample": true
+  },
+  {
+    "id": 12,
+    "slug": "body-wash",
+    "name": "សាប៊ូដុសខ្លួន ៥០០មល",
+    "enName": "Body wash · 500 ml",
+    "category": "beauty",
+    "price": 3.6,
+    "originalPrice": null,
+    "image": "/images/body-wash.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/09/04/c6b8fa1544918b38eb2ae93f3f5e37dd.png",
+    "isSample": true
+  },
+  {
+    "id": 13,
+    "slug": "fishing-rod",
+    "name": "ឈុតដងសន្ទូច ២៧០សម",
+    "enName": "Fishing rod set · 270 cm",
+    "category": "tools",
+    "price": 5.5,
+    "originalPrice": null,
+    "image": "/images/fishing-rod.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/27/b01b9b674b03a49143aa449bc68f1a6c.jpg",
+    "isSample": true
+  },
+  {
+    "id": 14,
+    "slug": "bubble-plane",
+    "name": "យន្តហោះពពុះសម្រាប់កុមារ",
+    "enName": "Bubble toy airplane",
+    "category": "toys",
+    "price": 7.5,
+    "originalPrice": null,
+    "image": "/images/bubble-plane.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/04/03/f96d006fa792ef2e94ef6ea122d1df2d.jpg",
+    "isSample": true
+  },
+  {
+    "id": 15,
+    "slug": "power-strip",
+    "name": "ព្រីខ្សែភ្លើង",
+    "enName": "Power strip",
+    "category": "electronics",
+    "price": 6.5,
+    "originalPrice": null,
+    "image": "/images/power-strip.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/17/6164f94b7ef3f0766db62e84fa2f5009.png",
+    "isSample": true
+  },
+  {
+    "id": 16,
+    "slug": "beef-snack",
+    "name": "ប្រហិតរសជាតិសាច់គោ ១៨ក្រាម · ៣០កញ្ចប់",
+    "enName": "Beef-flavour snack · 30 packs",
+    "category": "food",
+    "price": 3.25,
+    "originalPrice": null,
+    "image": "/images/beef-snack.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/20/3ca62e23105d9d505ddb7fb5195543b7.jpg",
+    "isSample": true
+  },
+  {
+    "id": 17,
+    "slug": "hair-removal-cream",
+    "name": "ក្រែមជម្រុះរោម One Spring ៦០ក្រាម",
+    "enName": "One Spring hair removal cream · 60 g",
+    "category": "beauty",
+    "price": 0.5,
+    "originalPrice": null,
+    "image": "/images/hair-removal-cream.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2025/11/07/365caeb5d7deb168ce5dbd5baa5a837c.jfif",
+    "isSample": true
+  },
+  {
+    "id": 18,
+    "slug": "crab-snack",
+    "name": "បន្ទះសាច់ក្តាមរសជាតិហឹរ · ៣០កញ្ចប់",
+    "enName": "Spicy crab-flavour snack · 30 packs",
+    "category": "food",
+    "price": 3.25,
+    "originalPrice": null,
+    "image": "/images/crab-snack.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/10/20/7fb8edc37f63ad604ea533c3fdcaa856.jpg",
+    "isSample": true
+  },
+  {
+    "id": 19,
+    "slug": "women-bag",
+    "name": "កាបូបស្ពាយនារី ០១៣",
+    "enName": "Women’s shoulder bag 013",
+    "category": "bags",
+    "price": 8.99,
+    "originalPrice": null,
+    "image": "/images/women-bag.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/08/28/31e373a80cfa10eaae6f322e16da5524.png",
+    "isSample": true
+  },
+  {
+    "id": 20,
+    "slug": "bluetooth-earbuds",
+    "name": "កាសប៊្លូធូសឥតខ្សែ Audiobop OP-S01",
+    "enName": "Audiobop OP-S01 wireless earbuds",
+    "category": "electronics",
+    "price": 3.66,
+    "originalPrice": null,
+    "image": "/images/bluetooth-earbuds.webp",
+    "stock": 30,
+    "description": "ទំនិញគំរូសម្រាប់សាកល្បងហាង។ សូមកែព័ត៌មាន និងចំនួនស្តុកមុនប្រើសម្រាប់ការលក់ពិតប្រាកដ។",
+    "descriptionEn": "Sample catalog item. Verify product details and stock before live selling.",
+    "variants": [
+      "ស្តង់ដារ"
+    ],
+    "sourceUrl": "https://cdn.mall169.com/uploads/images/2026/11/15/249825ab1205d62ac975366a92bb9b63.jpg",
+    "isSample": true
+  }
+]
