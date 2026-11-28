@@ -1,10 +1,10 @@
 import { MAX_CONTENT_BYTES } from '../content/validation';
+import { isSameOriginRequest } from './origin';
 import { ApiError } from './validation';
 
 /** Bound this larger CMS form while retaining the commerce same-origin gate. */
 export async function contentRequestBody(request: Request): Promise<unknown> {
-  const origin = request.headers.get('origin');
-  if (!origin || origin !== new URL(request.url).origin) {
+  if (!isSameOriginRequest(request)) {
     throw new ApiError(403, 'សូមរក្សាទុកអត្ថបទពីផ្ទាំង Admin របស់គេហទំព័រនេះ។', 'ORIGIN_MISMATCH');
   }
   if (!/^application\/json(?:\s*;|$)/i.test(request.headers.get('content-type') || '')) {

@@ -3,6 +3,7 @@ import type { User } from './types';
 import { ApiError } from './validation';
 import { randomToken, tokenHash, verifyTelegramIdToken } from './telegram-crypto';
 import { verifyMiniAppInitData } from './telegram-miniapp';
+import { isSameOriginRequest } from './origin';
 
 const CONFIG_KEY = 'telegram-login';
 const CHALLENGE_COOKIE = '__Host-dom_mall_tg_challenge';
@@ -91,8 +92,7 @@ export async function telegramApi(action: () => Promise<Response>): Promise<Resp
 }
 
 export async function telegramJsonBody(request: Request): Promise<Record<string, unknown>> {
-  const origin = request.headers.get('origin');
-  if (!origin || origin !== new URL(request.url).origin || request.headers.get('sec-fetch-site') === 'cross-site') {
+  if (!isSameOriginRequest(request)) {
     throw new ApiError(403, 'Please sign in from the store website.', 'ORIGIN_MISMATCH');
   }
   if (request.headers.get('content-type')?.split(';')[0].trim().toLowerCase() !== 'application/json') {

@@ -31,7 +31,7 @@ function compile(sourcePath) {
   let javascript = ts.transpileModule(source, {compilerOptions: {target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ESNext}}).outputText;
   javascript = javascript.replace(/\bfrom\s+(['"])([^'"]+)\1/g, (statement, quote, specifier) => {
     let dependency;
-    if (specifier === 'cloudflare:workers') dependency = runtimePath;
+    if (specifier === 'cloudflare:workers' || specifier === './local-env') dependency = runtimePath;
     else if (specifier.startsWith('.')) {
       const base = resolve(dirname(absolute), specifier);
       const file = [base, base + '.ts', join(base, 'index.ts')].find(candidate => existsSync(candidate) && !['', undefined].includes(extname(candidate)));

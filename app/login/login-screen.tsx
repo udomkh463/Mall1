@@ -31,7 +31,7 @@ export default function LoginScreen({ ownerMode = false, defaultReturnTo = owner
   const wrongOwner = !!user && ownerMode && !isAdmin;
   return <main className="login-page">
     <div className="login-frame">
-      <a className="login-back" href="/" target="_top"><ChevronLeft size={18} />{t('login.back')}</a>
+      <a className="login-back" href="/"><ChevronLeft size={18} />{t('login.back')}</a>
       <section className="login-card" aria-labelledby="login-title">
         <div className="login-brand"><img src={t('login.logo')} alt="" /><span>{brand}<small>{t('login.brandCaption')}</small></span></div>
         <div className="login-intro-icon">{ownerMode ? <ShieldCheck size={31} /> : <ShoppingBag size={31} />}</div>
@@ -42,8 +42,8 @@ export default function LoginScreen({ ownerMode = false, defaultReturnTo = owner
           {user && <div className="login-identity"><div className="login-user-icon"><UserRound size={23}/></div><div><strong>{user.displayName}</strong><span>{user.email}</span></div><CheckCircle2 size={19}/></div>}
           {wrongOwner && <div className="login-warning" role="alert"><ShieldCheck size={21}/><div><strong>{t('login.ownerRequired')}</strong><p>{t('login.wrongAccount')}</p></div></div>}
           {ownerMode && !adminConfigured && !error && <p className="login-setup-note">{t('login.ownerSetup')}</p>}
-          {!user ? <a className="login-primary" href={signInPath(destination)} target="_top"><LogIn size={20}/>{t('login.continueChatGPT')}</a> : wrongOwner ? <a className="login-primary" href={signOutPath(loginPath(destination))} target="_top"><LogOut size={19}/>{t('login.switchAccount')}</a> : <a className="login-primary" href={destination} target="_top"><ExternalLink size={19}/>{ownerMode ? t('login.openAdmin') : t('login.continue')}</a>}
-          {user && !wrongOwner && <a className="login-signout" href={signOutPath(loginPath(destination))} target="_top"><LogOut size={15}/>{t('login.signOut')}</a>}
+          {!user ? <a className="login-primary" href={signInPath(destination)}><LogIn size={20}/>{t('login.continueChatGPT')}</a> : wrongOwner ? <a className="login-primary" href={signOutPath(loginPath(destination))}><LogOut size={19}/>{t('login.switchAccount')}</a> : <a className="login-primary" href={destination}><ExternalLink size={19}/>{ownerMode ? t('login.openAdmin') : t('login.continue')}</a>}
+          {user && !wrongOwner && <a className="login-signout" href={signOutPath(loginPath(destination))}><LogOut size={15}/>{t('login.signOut')}</a>}
         </>}
         <div className="login-device-note"><Smartphone size={21}/><p>{t('login.devices')}</p></div>
         <details className="login-help"><summary>{t('login.helpTitle')}</summary><p>{t(ownerMode ? 'login.helpBody' : 'login.customerHelpBody')}</p><a href="/#/support">{t('login.helpLink')}</a></details>

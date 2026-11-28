@@ -8,9 +8,9 @@ function signOutResponse(request: Request, status: number) {
   const secure =
     request.headers.get("x-forwarded-proto") === "https" ||
     url.protocol === "https:";
-  const cookie = `__sites_local_auth=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax${
-    secure ? "; Secure" : ""
-  }`;
+  const cookie = secure
+    ? "__sites_local_auth=; Path=/; Max-Age=0; HttpOnly; SameSite=None; Secure"
+    : "__sites_local_auth=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax";
 
   return new Response(null, {
     status,

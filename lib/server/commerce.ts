@@ -8,6 +8,7 @@ import { CONTENT_BY_KEY, EMPTY_SITE_CONTENT, normalizeContent, ContentValidation
 import { contentRequestBody } from "./content-request";
 import { contentSaveStatement } from "./content-sql";
 import { readTelegramUser, telegramConfig, saveTelegramConfig, telegramJsonBody } from './telegram';
+import { isSameOriginRequest, requestOrigin } from "./origin";
 
 // Identity headers are injected and verified by the gateway. Never trust a
 // user ID from request JSON. ADMIN_EMAIL is a server-side runtime configuration.
@@ -75,8 +76,7 @@ export async function sessionData(request: Request) {
   return {user, isAdmin: owner, adminUser: owner ? gatewayUser : null, adminConfigured: !!runtime().ADMIN_EMAIL?.trim()};
 }
 async function body(request: Request): Promise<Record<string, any>> {
-  const origin = request.headers.get("origin");
-  if (!origin || origin !== new URL(request.url).origin)
+  if (!isSameOriginRequest(request))
     throw new ApiError(403, "Please submit this form from the store website.", "ORIGIN_MISMATCH");
   if (!request.headers.get("content-type")?.toLowerCase().startsWith("application/json"))
     throw new ApiError(415, "Use JSON for this request.", "JSON_REQUIRED");
@@ -118,13 +118,13 @@ export async function adminContentData(request: Request): Promise<{content: Site
 
 export async function adminTelegramData(request: Request) {
   requireAdmin(request);
-  return { ...await telegramConfig(), origin: new URL(request.url).origin };
+  return { ...await telegramConfig(), origin: requestOrigin(request) };
 }
 
 export async function updateTelegramSettings(request: Request) {
   requireAdmin(request);
   const input = await telegramJsonBody(request);
-  return { ...await saveTelegramConfig(input), origin: new URL(request.url).origin };
+  return { ...await saveTelegramConfig(input), origin: requestOrigin(request) };
 }
 
 export async function saveContent(request: Request): Promise<{content: SiteContent}> {

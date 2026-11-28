@@ -205,7 +205,7 @@ export default function TelegramLoginScreen() {
   const pending = phase === 'authorizing' || phase === 'verifying';
   return <main className="telegram-login-page">
     <div className="telegram-login-frame">
-      <a className="telegram-login-back" href="/" target="_top" aria-label={t('login.back')}><ChevronLeft size={23} /><span>{t('login.back')}</span></a>
+      <a className="telegram-login-back" href="/" aria-label={t('login.back')}><ChevronLeft size={23} /><span>{t('login.back')}</span></a>
       <section className="telegram-login-main" aria-labelledby="telegram-login-title">
         <div className="telegram-login-emblem" aria-hidden="true"><Send size={35} fill="white" strokeWidth={1.5} /></div>
         <p className="telegram-login-brand">{brand}</p>
@@ -214,7 +214,7 @@ export default function TelegramLoginScreen() {
         <p className="telegram-login-description">{t('telegram.description')}</p>
         {sessionLoading ? <p className="telegram-login-status" role="status"><LoaderCircle className="telegram-login-spin" size={20} />{t('login.checking')}</p> : user ? <>
           <div className="telegram-login-identity"><UserRound size={25} /><div><strong>{user.displayName}</strong><span>{t(user.provider === 'telegram' ? 'telegram.accountProvider' : 'telegram.existingAccount')}</span></div><CheckCircle2 size={20} /></div>
-          <a className="customer-telegram-button" href={destination} target="_top">{t('login.continue')}</a>
+          <a className="customer-telegram-button" href={destination}>{t('login.continue')}</a>
           <CustomerSignOut returnTo={'/login?return_to=' + encodeURIComponent(destination)} />
         </> : <>
           {sessionError && <div className="telegram-login-notice" role="alert"><CircleHelp size={20} /><div><p>{t('login.connectionError')}</p><button type="button" onClick={() => void refresh()}>{t('login.retry')}</button></div></div>}
@@ -231,12 +231,12 @@ export default function TelegramLoginScreen() {
             {errorKey && <div className="telegram-login-notice is-error" role="alert"><CircleHelp size={20} /><div><p>{t(errorKey)}</p><button type="button" onClick={() => void prepare()}><RefreshCw size={14} />{t('login.retry')}</button></div></div>}
           </>}
           <p className="telegram-login-new-account">{t('telegram.newAccount')}</p>
-          <div className="telegram-login-alternative"><span>{t('telegram.alternative')}</span><a href={signInPath(destination)} target="_top">{t('login.continueChatGPT')}</a></div>
+          <div className="telegram-login-alternative"><span>{t('telegram.alternative')}</span><a href={signInPath(destination)}>{t('login.continueChatGPT')}</a></div>
         </>}
         <div className="telegram-login-trust"><ShieldCheck size={21} /><p>{t('telegram.security')}</p></div>
-        <details className="telegram-login-help"><summary>{t('telegram.helpTitle')}</summary><p>{t('telegram.helpBody')}</p><a href="/#support" target="_top">{t('login.helpLink')}</a></details>
+        <details className="telegram-login-help"><summary>{t('telegram.helpTitle')}</summary><p>{t('telegram.helpBody')}</p><a href="/#support">{t('login.helpLink')}</a></details>
       </section>
-      <footer className="telegram-login-footer"><a href="/" target="_top">{t('telegram.browse')}</a><a href="/#support" target="_top">{t('login.helpLink')}</a></footer>
+      <footer className="telegram-login-footer"><a href="/">{t('telegram.browse')}</a><a href="/#support">{t('login.helpLink')}</a></footer>
     </div>
   </main>;
 }

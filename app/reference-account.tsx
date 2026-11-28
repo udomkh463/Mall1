@@ -93,11 +93,11 @@ const serviceLinks = [
               {profile.phone && <small>{profile.phone}</small>}
             </button>
           ) : (
-            <a className="ra-name" href={loginPath('/#account')} target="_top">
+            <a className="ra-name" href={loginPath('/#account')}>
               <strong>{name}</strong><ChevronRight size={14} aria-hidden="true" />
             </a>
           )}
-          {!user && <a className="ra-login" href={loginPath('/#account')} target="_top">{t("storefront.account.text036")}</a>}
+          {!user && <a className="ra-login" href={loginPath('/#account')}>{t("storefront.account.text036")}</a>}
         </div>
       </header>
 
